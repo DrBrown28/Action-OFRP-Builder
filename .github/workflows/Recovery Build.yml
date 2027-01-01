@@ -14,11 +14,11 @@ on:
       DEVICE_TREE_URL:
         description: 'DEVICE_TREE_URL'
         required: true
-        default: 'https://github.com/PHATWalrus/android_device_nothing_Metroid.git'
+        default: 'https://github.com/DrBrown28/TWRP-12.1-NP3.git'
       DEVICE_TREE_BRANCH:
         description: 'DEVICE_TREE_BRANCH'
         required: true
-        default: 'main'
+        default: 'Fox-12.1'
       DEVICE_PATH:
         description: 'DEVICE_PATH'
         required: true
